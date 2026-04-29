@@ -1,2 +1,14 @@
+# datasets
 *.csv
 data/
+
+# Python
+__pycache__/
+*.pyc
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# env
+venv/
+.env
